@@ -1,147 +1,79 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My BOO BOO 🤍</title>
+<title>Will You Be My Valentine? 💖</title>
 
 <style>
-body {
-    margin: 0;
-    padding: 0;
-    font-family: 'Segoe UI', sans-serif;
-    text-align: center;
-    background: linear-gradient(to bottom right, #ffe6f0, #fff5e6);
-    color: #6b4e71;
-    overflow-x: hidden;
-}
-
-.container {
-    padding: 50px 20px;
-}
-
-h1 {
-    font-size: 2.5rem;
-    color: #d291bc;
-}
-
-p {
-    font-size: 1.2rem;
-    max-width: 600px;
-    margin: auto;
-    line-height: 1.8;
-}
-
-button {
-    background-color: #fff;
-    color: #d291bc;
-    border: 2px solid #f7c6d9;
-    padding: 12px 25px;
-    margin: 15px;
-    border-radius: 25px;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background-color: #fce4ec;
-    transform: scale(1.08);
-}
-
-.hidden {
-    display: none;
-}
-
-.teddy {
-    font-size: 60px;
-}
-
-.heart {
-    position: fixed;
-    bottom: -10px;
-    font-size: 18px;
-    animation: floatUp 6s linear infinite;
-    opacity: 0.7;
-}
-
-@keyframes floatUp {
-    to {
-        transform: translateY(-100vh);
-        opacity: 0;
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        overflow: hidden;
+        text-align: center;
     }
-}
-</style>
-</head>
 
-<body>
-
-<audio id="music" loop>
-    <source src="tumse-behtar.mp3" type="audio/mp3">
-</audio>
-
-<div class="container">
-
-    <div class="teddy">🤍🧸 🤎</div>
-
-    <h1>Happy Valentine’s Day My BOO BOO 🤍</h1>
-
-    <p>
-        Dear Biren 🤎<br><br>
-        You are my brown teddy 🧸  
-        and I am your white teddy 🤍 <br><br>
-
-        Every time you call me BOO BOO,  
-        my heart becomes soft like cotton candy. 🍭💗 <br><br>
-
-        Our special memory — "I love him" —  
-        is my forever feeling. 💕  
-
-        I love you more than words can ever explain.
-    </p>
-
-    <br>
-
-    <button onclick="playSong()">🎵 Play Our Song</button>
-    <button onclick="forever()">Will you be my forever BOO BOO? 💍</button>
-    <button onclick="hug()">Can white teddy hug brown teddy forever? 🤗</button>
-
-    <p id="response" class="hidden"></p>
-
-</div>
-
-<script>
-function playSong() {
-    document.getElementById("music").play();
-}
-
-function forever() {
-    let text = document.getElementById("response");
-    text.innerHTML = "YAYYYY 🤍🧸 Brown teddy is stuck with white teddy foreverrr 💕";
-    text.classList.remove("hidden");
-    hearts();
-}
-
-function hug() {
-    let text = document.getElementById("response");
-    text.innerHTML = "BOO BOO hug activated 🤗🤎🤍 Never letting go!";
-    text.classList.remove("hidden");
-}
-
-function hearts() {
-    for (let i = 0; i < 25; i++) {
-        const heart = document.createElement("div");
-        heart.classList.add("heart");
-        heart.innerHTML = "🤍";
-        heart.style.left = Math.random() * 100 + "vw";
-        heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
-        document.body.appendChild(heart);
-
-        setTimeout(() => {
-            heart.remove();
-        }, 6000);
+    .container {
+        background: white;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        position: relative;
+        max-width: 90%;
+        width: 400px;
+        z-index: 2;
     }
-}
+
+    h1 {
+        color: #ff4d6d;
+        font-size: 24px;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s;
+    }
+
+    #yesBtn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #yesBtn:hover {
+        background-color: #ff1e4d;
+    }
+
+    #noBtn {
+        background-color: #888;
+        color: white;
+        position: relative;
+    }
+
+    .message {
+        font-size: 24px;
+        color: #ff4d6d;
+        margin-top: 20px;
+        font-weight: bold;
+        animation: pop 0.5s ease;
+    }
+
+    @keyframes pop {
+        0% { transform: scale(0); }
+        100% { transform: scale(1); }
+    }
+
+    /* F*
+
 </script>
 
 </body>
